@@ -1,0 +1,324 @@
+ @import url('https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap');
+ @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     text-wrap: pretty;
+     /* border: 1px solid red; */
+ }
+
+ :root {
+     --ffPrimary: "Nunito Sans", sans-serif;
+     --ffSecondary: "Merienda", cursive;
+ }
+
+ #heroSection {
+     background: url(./assets/images/home-bg.jpg) center/cover no-repeat;
+     height: 45rem;
+     display: flex;
+     align-items: center;
+     color: #000;
+     position: relative;
+     font-family: var(--ffSecondary);
+ }
+
+ #heroOverlay {
+     position: absolute;
+     inset: 0;
+     background: rgba(255, 255, 255, 0.35);
+ }
+
+ #heroContent {
+     position: relative;
+     z-index: 2;
+ }
+
+ .primaryBtn {
+
+     background-color: #be9c79;
+     cursor: pointer;
+     color: white;
+     font-size: 1.5rem;
+     padding: 10px 20px;
+     border: none;
+     /* font-family: var(--ffPrimary); */
+     text-decoration: none;
+     font-family: var(--ffPrimary);
+ }
+
+ .primaryBtn:hover {
+     background-color: #000000;
+     color: white;
+ }
+
+
+
+ .brandLogo {
+     width: 3rem;
+ }
+
+ .content p{
+    font-family: var(--ffPrimary);
+ }
+
+
+ .menuSection {
+     background-color: #ffffff;
+     padding-top: 80px;
+     padding-bottom: 80px;
+ }
+
+ .menuImg {
+     /* max-width: 50%; */
+ }
+
+ .menuTitle {
+     font-family: var(--ffSecondary);
+     font-size: 2.8rem;
+     line-height: 1.2;
+     color: #222;
+ }
+
+ .menuText {
+     font-size: 1rem;
+     color: #444;
+     max-width: 450px;
+ }
+
+ .menuBtn {
+     background-color: #be9c79;
+     cursor: pointer;
+     color: white;
+     font-size: 1.5rem;
+     padding: 5px 10px;
+     border: none;
+     /* font-family: var(--ffPrimary); */
+     text-decoration: none;
+     font-family: var(--ffPrimary);
+ }
+
+ .menuBtn:hover {
+     background-color: #000000;
+ }
+
+ .featuresSection {
+     padding: 30px;
+ }
+
+ .topIconImg {
+     width: 12rem;
+ }
+
+ .topIcon h2 {
+     font-family: var(--ffSecondary);
+     font-size: 2.5rem;
+ }
+
+ .featureItem {
+     background: #fff;
+     border-radius: 10px;
+     transition: 0.3s;
+ }
+
+ .featureImg {
+     width: 7rem;
+ }
+
+ .featureTitle {
+     font-size: 1.2rem;
+     font-weight: 600;
+ }
+
+ .featureText {
+     font-size: 0.9rem;
+     color: #555;
+ }
+
+ .popularMenuSection {
+     background-color: #fff;
+     padding: 20px;
+ }
+
+ .popularMenuHeader img {
+     max-width: 12rem;
+ }
+
+ .popularMenuHeader h2 {
+     font-family: var(--ffSecondary);
+ }
+
+ .popularMenuTitle {
+     font-size: 2.5rem;
+     font-weight: 700;
+     color: #222;
+ }
+
+ .popularMenuSubtitle {
+     font-size: 1rem;
+     color: #666;
+ }
+
+ .popularMenuImg {
+    width: 70%;
+ }
+
+ .popularMenuName {
+     font-size: 1.2rem;
+     font-weight: 600;
+     font-family: var(--ffPrimary);
+ }
+
+
+
+ .gallerySection {
+     background-color: #fff;
+     padding: 30px;
+ }
+
+ .galleryHeader img {
+     max-width: 12rem;
+ }
+
+ .galleryHeader h2 {
+     font-family: var(--ffSecondary);
+ }
+
+ .galleryTitle {
+     font-size: 2.5rem;
+     font-weight: 700;
+     color: #222;
+ }
+
+ .gallerySubtitle {
+     font-size: 1rem;
+     color: #666;
+ }
+
+ .galleryImg {
+     width: 60%;
+ }
+
+
+ .galleryCard {
+     /* width: auto; */
+ }
+
+
+ .galleryName {
+     font-size: 1.2rem;
+     font-weight: 600;
+     font-family: var(--ffPrimary);
+ }
+
+
+ .teamImg {
+     width: 80%;
+     /* height: 350px; */
+     /* PERFECT height like your screenshot */
+     object-fit: cover;
+     border-radius: 8px;
+ }
+
+ .teamHeader img {
+     max-width: 12rem;
+ }
+
+ .teamTitle {
+
+     font-weight: 700;
+     font-family: var(--ffSecondary);
+ }
+
+ .teamName {
+     font-size: 20px;
+     font-weight: 500;
+     margin: 0;
+ }
+
+
+ .contactSection {
+     padding: 60px 0;
+     background-color: #ffffff;
+ }
+
+ .contactImg {
+     max-width: 100%;
+     height: auto;
+ }
+
+ .contactForm {
+    font-family: var(--ffPrimary);
+     background-color: #fff;
+     padding: 50px 20px;
+     border: 1px solid #ccc;
+     /* border-radius: 8px; */
+   
+ }
+
+ .contactForm input {
+     margin-bottom: 20px;
+    font-size: 1.5rem;
+ }
+
+ .buttonCustom {
+     background-color: #be9c79;
+     cursor: pointer;
+     color: white;
+     font-size: 1rem;
+     padding: 10px 10px;
+     border: none;
+     text-decoration: none;
+     font-family: var(--ffPrimary);
+ }
+
+ .buttonCustom:hover {
+     background-color: #000000;
+ }
+
+
+ .footerSection {
+     background-color: #fff;
+     color: #000;
+     font-family: var(--ffPrimary);
+ }
+
+ .footerIcon {
+     width: 60px;
+     height: 60px;
+     background-color: #c19a76;
+     border-radius: 50%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     margin: 0 auto;
+ }
+
+ .iconImage {
+     width: 30px;
+     height: 30px;
+ }
+
+ .footerSection h6 {
+     margin-top: 10px;
+     margin-bottom: 5px;
+     font-weight: 400;
+     text-align: center;
+     font-size: 1.5rem;
+ }
+
+ .footerSection p {
+     margin: 0;
+     text-align: center;
+ }
+
+ .footerIcon i {
+     color: white;
+     font-size: 2rem;
+ }
+
+ .designerName {
+     color: #c19a76;
+ }
